@@ -111,3 +111,5 @@ menstyle/
 
 - Product photography is loaded from Unsplash. The site is intended as a portfolio/demo project, so images and branding are illustrative.
 - Checkout is intentionally front-end only: no data leaves the browser and no payment details are collected.
+# menstyle
+MENSTYLE is a modern men's fashion shopping website built using React, Vite, and CSS. It features product categories, search and filtering, product listings, and a functional shopping cart with quantity management. Designed with a clean, responsive interface for a smooth and simple online shopping experience.
